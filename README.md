@@ -1,4 +1,4 @@
-# Firmware Regression Testing Framework
+# Infra Guard - Automated Firmware CI/CD and Validation Platform
 
 ![CI](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
